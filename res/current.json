@@ -428,5 +428,66 @@
         "source":"Pixabay - Glass Shatter + Div. Kicks and Snares",
         "state":2,
         "note":"Heavily edited"
+    },
+    "damage_small":{
+        "source":"PEAK - Au_KickImpact",
+        "state":2,
+        "note":"Edited"
+    },
+    "damage_medium":{
+        "source":"PEAK - Au_DMG_Impact_Small",
+        "state":2,
+        "note":"Edited"
+    },
+    "damage_large":{
+        "source":"PEAK - Au_DMG_Impact_Large",
+        "state":2,
+        "note":"Edited"
+    },
+    "failure":{
+        "source":"Spin Rhythm XD - Track Fail",
+        "state":1,
+        "note":"Edited"
+    },
+    "gameover":{
+        "source":"Spin Rhythm XD - Track Fail",
+        "state":1,
+        "note":"Edited"
+    },
+    "inject":{
+        "source":"Megabonk - QuinsMask",
+        "state":1,
+        "note":""
+    },
+    "levelup":{
+        "source":"RYOQUCHA 10k Followers Sample Pack",
+        "state":0,
+        "note":""
+    },
+    "staffsilence":{
+        "source":"RYOQUCHA 10k Followers Sample Pack",
+        "state":0,
+        "note":""
+    },
+    "staffspam":{
+        "source":"RYOQUCHA 10k Followers Sample Pack",
+        "state":0,
+        "note":""
+    },
+    "wound":{
+        "source":"PEAK - Buzzer",
+        "state":1,
+        "note":""
+    },
+    "timer1":{
+        "source":"osu!lazer - countdown-warn",
+        "state":0,
+        "note":""
+    },
+    "timer2":{
+        "source":"PEAK - countdown-warn-final",
+        "state":0,
+        "note":""
     }
+
 }
