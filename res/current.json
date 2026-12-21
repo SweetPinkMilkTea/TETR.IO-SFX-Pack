@@ -514,6 +514,11 @@
         "state":0,
         "note":""
     },
+    "card_reverse_impact":{
+        "source":"osu!lazer - beatmap-impact",
+        "state":0,
+        "note":""
+    },
     "garbagewindup_2":{
         "source":"Various osu!lazer sounds",
         "state":0,
