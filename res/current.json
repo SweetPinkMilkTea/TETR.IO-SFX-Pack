@@ -485,9 +485,49 @@
         "note":""
     },
     "timer2":{
-        "source":"PEAK - countdown-warn-final",
+        "source":"osu!lazer - countdown-warn-final",
         "state":0,
         "note":""
+    },
+    "se_vol_blip":{
+        "source":"osu!lazer - score-tick",
+        "state":0,
+        "note":""
+    },
+    "detonate1":{
+        "source":"RATSHOT - Guntrap2",
+        "state":0,
+        "note":""
+    },
+    "detonate2":{
+        "source":"RATSHOT - Guntrap3",
+        "state":0,
+        "note":""
+    },
+    "purchase_start":{
+        "source":"RATSHOT - GachaponBuy",
+        "state":0,
+        "note":""
+    },
+    "showscore":{
+        "source":"osu!lazer - stage-change",
+        "state":0,
+        "note":""
+    },
+    "garbagewindup_2":{
+        "source":"Various osu!lazer sounds",
+        "state":0,
+        "note":"Edited"
+    },
+    "garbagewindup_3":{
+        "source":"Various osu!lazer sounds",
+        "state":0,
+        "note":"Edited"
+    },
+    "garbagewindup_4":{
+        "source":"Various osu!lazer sounds",
+        "state":0,
+        "note":"Edited"
     }
 
 }
